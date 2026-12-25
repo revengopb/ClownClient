@@ -7,7 +7,7 @@ static def getDate() { return new Date().format('yyyyMMdd') }
 def getVersionName = {
     // Show clean "CS Launcher v2 Build 1.1.5" style version names.
     String semVer = "1.1.5"
-    
+
     // Try to get a git tag for the full version
     ByteArrayOutputStream TAG = new ByteArrayOutputStream()
     exec {
@@ -19,7 +19,7 @@ def getVersionName = {
             e.printStackTrace();
         }
     }
-    
+
     String tagStr = TAG.toString().trim()
     if (!tagStr.isEmpty()) {
         // If the tag looks like a semver (e.g. "v1.1.5" or "1.1.5"), use it directly
@@ -27,7 +27,7 @@ def getVersionName = {
             return tagStr
         }
     }
-    
+
     // Fallback: just return the semVer
     return "v" + semVer
 }
@@ -124,7 +124,7 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
             // defaultConfig already set
             // multiDexEnabled = true
-            if             signingConfig signingConfigs.customDebug
+            signingConfig signingConfigs.customDebug
             resValue "string", "app_name", "ClownClient"
             resValue "string", "app_short_name", "ClownClient"
             resValue 'string', 'storageProviderAuthorities', 'com.craftstudio.cslauncher.gamefolder'
