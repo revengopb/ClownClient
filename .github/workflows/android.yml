@@ -1,4 +1,4 @@
-name: CS Launcher V2 CI
+name: ClownClient CI
 
 on:
   pull_request:
@@ -157,8 +157,8 @@ jobs:
             ### Downloads
             | File | Description |
             |------|-------------|
-            | `CS-LAUNCHER-V2.apk` | ✅ **Recommended** — Signed release build with bundled JRE 8 |
-            | `CS-LAUNCHER-V2-NO-RUNTIME.apk` | Signed release build without bundled runtime (smaller, requires device JRE) |
+            | `ClownClient.apk` | ✅ **Recommended** — Signed release build with bundled JRE 8 |
+            | `CLOWNCLIENT-NO-RUNTIME.apk` | Signed release build without bundled runtime (smaller, requires device JRE) |
 
             > ℹ️ Verify your download with the `.md5` / `.sha256` checksum files.
           allowUpdates: true
